@@ -114,7 +114,7 @@ export default function AdminSigninPage() {
         <p
           className={`${raleway.className} text-center text-[#94a3b8] text-sm mb-8`}
         >
-          Welcome back to Nova-Wealth Admin
+          Welcome back to Admin
         </p>
 
         {/* Error Message */}
